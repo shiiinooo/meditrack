@@ -1,0 +1,11 @@
+# Local secrets and env files
+.env
+.env.local
+.env.*.local
+SEED_LOGINS.txt
+
+# OS / IDE
+.DS_Store
+.idea/
+*.iml
+.vscode/
